@@ -1,0 +1,585 @@
+Timestamp:    24562.088441    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24562.088443    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24562.128008    ID:      1ba    S Rx                DL:  8    04 00 00 7f 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24562.128222    ID:      73a    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24562.134579    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24562.989408    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24562.989424    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24563.127935    ID:      1ba    S Rx                DL:  8    04 00 00 7f 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24563.128191    ID:      73a    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24563.883276    ID:      1e7    S Rx                DL:  8    04 00 00 00 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24563.883532    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24563.887953    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24563.887970    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24564.127905    ID:      1ba    S Rx                DL:  8    04 00 00 7f 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24564.128161    ID:      73a    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24564.382913    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24564.788548    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24564.788551    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24565.127844    ID:      1ba    S Rx                DL:  8    04 00 00 7f 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24565.128100    ID:      73a    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24565.382883    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24565.689157    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24565.689160    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24566.382796    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24566.589730    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24566.589732    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24567.488342    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24567.488345    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24568.130308    ID:      1e7    S Rx                DL:  8    04 00 00 00 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24568.130564    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24568.387918    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24568.387919    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24568.629945    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24569.288543    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24569.288545    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24569.629868    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24570.189171    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24570.189173    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24570.629837    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24571.088752    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24571.088755    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24571.988363    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24571.988379    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24572.374540    ID:      1e7    S Rx                DL:  8    04 00 00 00 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24572.374796    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24572.874131    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24572.887960    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24572.887976    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24573.788553    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24573.788556    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24573.874100    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24574.688163    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24574.688165    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24574.874070    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24575.589732    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24575.589735    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24576.489334    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24576.489337    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24576.615267    ID:      1e7    S Rx                DL:  8    04 00 00 00 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24576.615523    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24577.114904    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24577.388953    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24577.388955    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24578.114858    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24578.289549    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24578.289550    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24579.114744    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24579.189618    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24579.189620    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24580.088237    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24580.088238    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24580.089584    ID:      008    S Rx E              DL:  4    00 19 00 10                 Channel: PCAN_USBBUS1
+Timestamp:    24580.090096    ID:      008    S Rx E              DL:  4    00 19 00 18                 Channel: PCAN_USBBUS1
+Timestamp:    24580.090608    ID:      008    S Rx E              DL:  4    00 19 00 20                 Channel: PCAN_USBBUS1
+Timestamp:    24580.091120    ID:      008    S Rx E              DL:  4    00 19 00 28                 Channel: PCAN_USBBUS1
+Timestamp:    24580.091590    ID:      008    S Rx E              DL:  4    00 19 00 30                 Channel: PCAN_USBBUS1
+Timestamp:    24580.092101    ID:      008    S Rx E              DL:  4    00 19 00 38                 Channel: PCAN_USBBUS1
+Timestamp:    24580.092613    ID:      008    S Rx E              DL:  4    00 19 00 40                 Channel: PCAN_USBBUS1
+Timestamp:    24580.093125    ID:      008    S Rx E              DL:  4    00 19 00 48                 Channel: PCAN_USBBUS1
+Timestamp:    24580.093637    ID:      008    S Rx E              DL:  4    00 19 00 50                 Channel: PCAN_USBBUS1
+Timestamp:    24580.094107    ID:      008    S Rx E              DL:  4    00 19 00 58                 Channel: PCAN_USBBUS1
+Timestamp:    24580.094619    ID:      008    S Rx E              DL:  4    00 19 00 60                 Channel: PCAN_USBBUS1
+Timestamp:    24580.095131    ID:      008    S Rx E              DL:  4    00 19 00 68                 Channel: PCAN_USBBUS1
+Timestamp:    24580.095643    ID:      008    S Rx E              DL:  4    00 19 00 70                 Channel: PCAN_USBBUS1
+Timestamp:    24580.096155    ID:      008    S Rx E              DL:  4    00 19 00 78                 Channel: PCAN_USBBUS1
+Timestamp:    24580.096624    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.097179    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.097733    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.098245    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.098800    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.099312    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.099867    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.100378    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.100933    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.101488    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.102000    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.102554    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.103066    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.103621    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.104133    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.104688    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.105200    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.105754    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.106309    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.106821    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.107376    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.107888    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.108442    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.108954    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.109509    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.110063    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.110575    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.111130    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.111642    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.112197    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.112709    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.113263    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.113775    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.114330    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.114885    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.115397    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.115951    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.116463    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.117018    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.117530    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.118084    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.118639    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.119151    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.119706    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.120218    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.120772    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.121284    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.121839    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.122351    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.122906    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.123460    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.123972    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.124527    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.125039    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.125594    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.126105    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.126660    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.127215    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.127727    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.128281    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.128793    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.129348    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.129860    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.130415    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.130927    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.131481    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.132036    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.132548    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.133103    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.133615    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.134169    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.134681    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.135236    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.135790    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.136302    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.136857    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.137369    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.137924    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.138436    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.138990    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.139502    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.140057    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.140612    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.141124    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.141678    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.142190    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.142745    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.143257    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.143811    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.144366    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.144878    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.145433    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.145945    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.146499    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.147011    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.147566    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.148078    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.148633    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.149187    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.149699    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.150254    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.150766    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.151321    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.151832    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.152387    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.152942    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.153454    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.154008    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.154520    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.155075    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.155587    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.156142    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.156654    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.157208    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.157763    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.158275    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.158830    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.159342    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.159896    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.160408    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.160963    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.161517    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.162029    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.162584    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.163096    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.163651    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.164163    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.164717    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.165229    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.165784    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.166339    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.166851    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.167405    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.167917    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.168472    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.168984    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.169538    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.170093    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.170605    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.171160    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.171672    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.172226    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.172738    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.173293    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.173805    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.174360    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.174914    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.175426    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.175981    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.176493    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.177048    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.177559    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.178114    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.178669    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.179181    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.179735    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.180247    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.180802    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.181314    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.181869    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.182381    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.182935    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.183490    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.184002    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.184557    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.185069    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.185623    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.186135    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.186690    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.187244    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.187756    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.188311    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.188823    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.189378    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.189890    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.190444    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.190956    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.191511    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.192066    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.192578    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.193132    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.193644    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.194199    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.194711    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.195265    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.195820    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.196332    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.196887    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.197399    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.197953    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.198465    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.199020    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.199532    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.200087    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.200641    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.201153    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.201708    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.202220    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.202774    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.203286    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.203841    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.204396    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.204908    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.205462    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.205974    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.206529    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.207041    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.207596    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.208108    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.208662    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.209217    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.209729    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.210284    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.210796    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.211350    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.211862    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.212417    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.212971    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.213483    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.214038    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.214550    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.215105    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.215617    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.216171    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.216683    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.217238    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.217793    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.218305    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.218859    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.219371    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.219926    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.220438    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.220992    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.221547    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.222059    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.222614    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.223126    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.223680    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.224192    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.224747    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.225259    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.225814    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.226368    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.226880    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.227435    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.227947    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.228501    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.229013    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.229568    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.230123    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.230635    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.231189    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.231701    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.232256    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.232768    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.233323    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.233835    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.234389    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.234944    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.235456    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.236011    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.236523    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.237077    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.237589    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.238144    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.238698    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.239210    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.239765    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.240277    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.240832    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.241344    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.241898    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.242410    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.242965    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.243520    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.244032    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.244586    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.245098    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.245653    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.246165    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.246719    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.247274    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.247786    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.248341    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.248853    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.249407    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.249919    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.250474    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.250986    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.251541    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.252095    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.252607    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.253162    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.253674    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.254228    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.254740    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.255295    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.255850    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.256362    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.256916    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.257428    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.257983    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.258495    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.259050    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.259562    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.260116    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.260671    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.261183    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.261738    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.262250    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.262804    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.263316    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.263871    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.264425    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.264937    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.265492    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.266004    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.266559    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.267071    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.267625    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.268137    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.268692    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.269247    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.269759    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.270313    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.270825    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.271380    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.271892    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.272446    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.273001    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.273513    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.274068    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.274580    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.275134    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.275646    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.276201    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.276713    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.277268    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.277822    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.278334    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.278889    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.279401    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.279955    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.280467    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.281022    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.281577    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.282089    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.282643    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.283155    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.283710    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.284222    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.284777    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.285289    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.285843    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.286398    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.286910    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.287465    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.287977    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.288531    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.289043    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.289598    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.290152    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.290664    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.291219    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.291731    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.292286    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.292798    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.293352    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.293864    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.294419    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.294974    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.295486    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.296040    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.296552    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.297107    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.297619    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.298173    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.298728    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.299240    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.299795    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.300307    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.300861    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.301373    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.301928    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.302440    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.302995    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.303549    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.304061    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.304616    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.305128    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.305682    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.306194    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.306749    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.307304    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.307816    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.308370    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.308882    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.309437    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.309949    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.310504    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.311016    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.311570    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.312125    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.312637    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.313192    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.313703    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.314258    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.314770    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.315325    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.315879    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.316391    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.316946    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.317458    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.318013    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.318525    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.319079    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.319591    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.320146    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.320701    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.321213    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.321767    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.322279    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.322834    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.323346    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.323900    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.324455    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.324967    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.325522    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.326034    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.326588    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.327100    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.327655    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.328167    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.328722    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.329276    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.329788    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.330343    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.330855    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.331409    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.331921    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.332476    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.333031    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.333543    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.334097    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.334609    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.335164    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.335676    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.336231    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.336743    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.337297    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.337852    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.338364    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.338919    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.339430    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.339985    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.340497    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.341052    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.341606    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.342118    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.342673    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.343185    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.343740    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.344252    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.344806    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.345318    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.345873    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.346428    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.346940    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.347494    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.348006    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.348561    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.349073    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.349627    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.350182    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.350694    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.351249    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.351761    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.352315    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.352827    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.353382    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.353894    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.354449    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.355003    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.355515    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.356070    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.356582    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.357136    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.357648    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.358203    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.358758    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.359270    ID:      008    S Rx E              DL:  4    00 19 00 80                 Channel: PCAN_USBBUS1
+Timestamp:    24580.359867    ID:      008    S Rx E              DL:  4    00 19 00 7f                 Channel: PCAN_USBBUS1
+Timestamp:    24580.860541    ID:      1e7    S Rx                DL:  8    04 00 00 00 00 00 00 b4     Channel: PCAN_USBBUS1
+Timestamp:    24580.860797    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24580.989833    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24580.989835    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24581.359115    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
+Timestamp:    24581.889401    ID:      23a    S Rx                DL:  8    23 32 04 01 00 01 00 00     Channel: PCAN_USBBUS1
+Timestamp:    24581.889418    ID:      239    S Rx                DL:  8    01 02 01 02 30 32 56 00     Channel: PCAN_USBBUS1
+Timestamp:    24582.359085    ID:      767    S Rx                DL:  1    05                          Channel: PCAN_USBBUS1
